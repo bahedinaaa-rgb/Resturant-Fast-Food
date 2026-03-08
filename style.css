@@ -1,0 +1,247 @@
+body {
+    margin: 0; /* Remove default browser margin to eliminate unwanted gaps around the page */
+}
+html {
+    scroll-behavior: smooth;
+}
+nav {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+    background-color: brown;
+}
+.container img{
+    width: 90px;
+    height: 90px;
+}
+nav .container{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+}
+nav .row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+ ul{
+     display: flex;
+     justify-content: space-between;
+     align-items: center;
+     list-style: none;
+     gap: 40px;
+
+}
+li a{
+    text-decoration:none ;
+    font-size: 18px;
+    color: white;
+
+}
+li a:hover{
+    background-color: rgb(114, 45, 45) ;
+    border-radius: 8px;
+    padding-block: 1px 1px 10px 10px;
+    margin-left: auto;
+    margin-right: auto;
+    
+}
+.container-header{
+    background-image: url(./imegs/header1.jpg);
+    background-size: cover;
+    background-position: center;
+    background-position: center;
+    height: 500px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    padding-top: 100px; /* Use padding to push content down, eliminating the white gap */
+    box-sizing: border-box; /* Include padding in the element's total height */
+}
+.container-header {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url(./imegs/header1.jpg);
+   
+}
+.container-header .row h1{
+    color: #fff;
+    font-size: 80px;
+    text-align: center;
+    border: solid 10px brown;
+    padding: 20px;
+    text-decoration: overline;
+}
+.container-header .row p{
+    color: brown;
+    font-size: 25px;
+    text-align: center;
+
+}
+.container-header .row p span{
+    color: aliceblue;
+}
+ .btn-primary{
+    color: aliceblue;
+    font-size: 30px;
+    text-decoration: none;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    width:fit-content ;
+    border: 5px  solid brown;
+    padding: 10px 20px;
+    border-radius: 8px;
+
+ }
+ .btn-primary:hover{
+    background-color: brown;
+ }
+ <!--js-->.container-menu{
+    background-image: url(./imegs/fast-food-restaurant-menu-chalkboard_1284-17364.avif);
+    background-size: cover;
+    background-position: center;
+    background-position: center;
+    width: 80%;
+    height: 80vh;
+    margin-left: auto;
+    margin-right: auto;
+    border:10px solid brown ;
+
+ }
+  .container-menu h1{
+    color:#fff;
+    text-align: center;
+    font-size: 40px;
+    text-decoration: overline;
+    text-transform: uppercase;
+    margin-top: 0px;
+    padding-top: 2rem;
+    
+ }
+ .container-menu img{
+    width: 450px;
+    align-items: center;
+    margin-left: auto;
+    margin-right: auto;
+    display: block;
+    
+ }
+ .container-menu {
+    background-color: brown;
+    color: aliceblue;
+    
+ }
+ #section{
+    margin-top: 0px;
+ }
+
+/* =================
+   Book a Table & Contact Sections
+   ================= */
+
+/* General styling for both sections */
+#book-table, #contact, #about {
+    padding: 60px 0;
+    text-align: center;
+}
+
+/* Style for the titles (h2) */
+#book-table h2, #contact h2, #about h2 {
+    font-size: 2.5rem;
+    margin-bottom: 40px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+/* About Section Styling */
+#about {
+    background-color: antiquewhite;
+    border-bottom: 5px solid brown;
+}
+
+#about h2 {
+    color: brown;
+    text-decoration: overline;
+    font-weight: bold;
+}
+
+#about p {
+    font-size: 1.5rem;
+    line-height: 1.6;
+    max-width: 800px;
+    margin: 0 auto;
+    color: #4e342e;
+}
+
+/* Book a Table Section */
+#book-table {
+    background-color: brown; /* Light gray background */
+}
+
+#book-table h2 {
+    color:#fff;
+}
+
+#book-table form {
+    max-width: 700px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 20px; /* Space between form fields */
+}
+
+#book-table form input {
+    width: 100%;
+    padding: 15px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 1rem;
+    box-sizing: border-box; /* To include padding in the width */
+}
+
+/* Assuming .btn-primary is your main button style, let's make sure it's consistent */
+#book-table .btn-primary {
+    background-color: #ff9800; /* A nice orange color */
+    color: white;
+    padding: 15px 30px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 1.1rem;
+    font-weight: bold;
+    text-transform: uppercase;
+    transition: background-color 0.3s ease;
+}
+
+#book-table .btn-primary:hover {
+    background-color: #e68900; /* A darker shade on hover */
+}
+
+
+/* Contact Us Section */
+#contact {
+    background-color: #222; /* Dark background */
+    color: #fff;
+}
+
+#contact h2 {
+    color: #fff;
+}
+
+.contact-info {
+    font-size: 1.2rem;
+    line-height: 1.8;
+}
+
+.contact-info p {
+    margin-bottom: 15px;
+}
+
+/* Make the labels (Address, Phone, Email) stand out */
+.contact-info strong {
+    color: brown; /* Use the same primary color */
+    margin-right: 10px;
+}
