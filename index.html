@@ -5,13 +5,75 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>food</title>
     <link rel="stylesheet" href="style.css">
+    <style>
+        /* General responsive settings */
+        * {
+            box-sizing: border-box;
+        }
+        img {
+            max-width: 100%;
+            height: auto;
+        }
+        /* Styles for small screens (phones) */
+        @media (max-width: 768px) {
+            /* Hamburger Menu Styles */
+            .menu-toggle {
+                display: block; /* Show the hamburger button */
+            }
+
+            nav .container {
+                justify-content: space-between; /* Space out logo and hamburger */
+                padding: 0 20px;
+            }
+
+            /* Hide the navigation links by default on mobile */
+            #nav-menu {
+                display: none; /* Hide the menu */
+                position: absolute;
+                top: 90px; /* Position below the navbar (adjust based on nav height) */
+                left: 0;
+                width: 100%;
+                background-color: brown;
+                z-index: 999;
+            }
+
+            /* Show the menu when the 'active' class is added by JavaScript */
+            #nav-menu.active {
+                display: block;
+            }
+
+            /* Style the list for vertical layout */
+            #nav-menu ul {
+                flex-direction: column;
+                align-items: center;
+                gap: 0;
+            }
+
+            #nav-menu li {
+                width: 100%;
+                text-align: center;
+            }
+
+            #nav-menu li a {
+                padding: 15px;
+                display: block; /* Make the whole area clickable */
+            }
+
+            /* Other responsive adjustments */
+            .container, .container-header, .container-menu {
+                width: 100%;
+                padding: 0 20px;
+            }
+        }
+    </style>
 </head>
 
 <body>
     
     <nav>
         <div class="container">
-            <div class="row">
+            <img src="./imegs/fast-food-logo-restaurant-logo-design-template-cc731b4f2a5005f5716bec573cbeaf1d_screen.png" alt="fast-food-logo">
+            <div class="row" id="nav-menu">
                 <ul>
                   <li><a href="#home">Home</a></li>
                   <li><a href="#about">About</a></li>
@@ -19,8 +81,10 @@
                   <li><a href="#menu">Menu</a></li>
                 </ul>
             </div>
-            <img src="./imegs/fast-food-logo-restaurant-logo-design-template-cc731b4f2a5005f5716bec573cbeaf1d_screen.png" alt="fast-food-logo">
-              
+            <!-- Hamburger Button (only visible on mobile) -->
+            <button class="menu-toggle" id="mobile-menu-toggle" aria-label="Open navigation menu">
+                &#9776; <!-- Hamburger Icon -->
+            </button>
         </div>
     </nav>
     
@@ -79,5 +143,14 @@
 
     </main>
     
+    <script>
+        const menuToggle = document.getElementById('mobile-menu-toggle');
+        const navMenu = document.getElementById('nav-menu');
+
+        menuToggle.addEventListener('click', () => {
+            // Toggle the 'active' class to show/hide the menu
+            navMenu.classList.toggle('active');
+        });
+    </script>
 </body>
 </html>

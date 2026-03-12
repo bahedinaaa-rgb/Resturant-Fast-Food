@@ -18,14 +18,10 @@ nav {
 }
 nav .container{
     display: flex;
-    justify-content: space-between;
     align-items: center;
-
 }
 nav .row {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
+    margin-left: auto; /* Push the navigation links to the right */
 }
  ul{
      display: flex;
@@ -39,6 +35,7 @@ li a{
     text-decoration:none ;
     font-size: 18px;
     color: white;
+    padding-right: 10px;
 
 }
 li a:hover{
@@ -47,6 +44,15 @@ li a:hover{
     padding-block: 1px 1px 10px 10px;
     margin-left: auto;
     margin-right: auto;
+    
+}
+.menu-toggle {
+    display: none; /* Hidden by default on large screens */
+    background: none;
+    border: none;
+    color: white;
+    font-size: 30px;
+    cursor: pointer;
     
 }
 .container-header{
